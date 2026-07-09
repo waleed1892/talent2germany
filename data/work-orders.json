@@ -1,0 +1,50 @@
+[
+  {
+    "id": "a50fdfe8-06f9-4063-9383-dc1cd4f5feab",
+    "title": "Replace brake pads on delivery van",
+    "description": "Front brake pads are worn down to 2mm. Replace with OEM parts.",
+    "priority": "High",
+    "status": "Open",
+    "updatedAt": "2026-07-09T01:11:14.145Z"
+  },
+  {
+    "id": "001847ee-4b40-410a-bb5e-85c9312d90ed",
+    "title": "Fix leaking pipe under sink - Unit 4B",
+    "description": "Tenant reported water leaking from pipe under kitchen sink. Needs immediate attention to prevent water damage.",
+    "priority": "Medium",
+    "status": "In Progress",
+    "updatedAt": "2026-07-09T02:11:14.146Z"
+  },
+  {
+    "id": "f058a992-9c69-4cb6-aac3-bffd1a084c12",
+    "title": "Annual HVAC maintenance - Building A",
+    "description": "Perform routine maintenance on all HVAC units in Building A. Includes filter replacement and coil cleaning.",
+    "priority": "Low",
+    "status": "Done",
+    "updatedAt": "2026-07-09T03:11:14.146Z"
+  },
+  {
+    "id": "fd232c7d-487e-4576-890b-73f7f5fbf899",
+    "title": "Repair garage door opener",
+    "description": "Garage door opener motor is making unusual noise and intermittently failing to close.",
+    "priority": "Medium",
+    "status": "Open",
+    "updatedAt": "2026-07-09T04:11:14.146Z"
+  },
+  {
+    "id": "91ea274d-867b-4805-8117-cd74e58941ff",
+    "title": "Replace light fixtures in hallway",
+    "description": "Replace 10 fluorescent tube fixtures with LED panels on the third floor corridor.",
+    "priority": "Low",
+    "status": "Done",
+    "updatedAt": "2026-07-09T05:11:14.146Z"
+  },
+  {
+    "id": "eb9e4db2-618f-419c-a830-fa738e1ef7ee",
+    "title": "Emergency electrical outage - Server Room",
+    "description": "Server room experienced a power surge. UPS needs inspection and reset. Critical infrastructure.",
+    "priority": "High",
+    "status": "In Progress",
+    "updatedAt": "2026-07-09T06:11:14.146Z"
+  }
+]
